@@ -43,6 +43,14 @@ A full-stack task management application built using the MERN stack. Frigga Task
 - Git and GitHub
 - Code0 VS Code Extension
 
+
+
+
+
+
+
+
+
 ## Project Architecture
 
 ```text
@@ -70,6 +78,10 @@ Frigga-TaskFlow/
 │
 └── README.md
 ```
+
+
+
+
 
 ## Installation and Setup
 
@@ -308,7 +320,7 @@ MERN Stack Developer
 
 **Project:** Frigga TaskFlow
 
-**GitHub:** https://github.com/adesh8766/Frigga-TaskFlow.git
-#   F r i g g a . T a s k F l o w  
- #   T a s k - f l o w  
+**GitHub:** https://github.com/adesh8766/Frigga-TaskFlow-MERN
+
+ 
  
